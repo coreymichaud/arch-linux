@@ -1,0 +1,40 @@
+{
+  "disable_ai": true,
+  "markdown_preview": {
+    "font_size": 15.0
+  },
+  "agent": {
+    "button": true,
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": "Duskfox - opaque",
+  "languages": {
+     "Python": {
+       "language_servers": [
+         "ty",
+         "!pyrefly",
+         "!basedpyright",
+         "..."
+       ]
+     }
+   },
+}

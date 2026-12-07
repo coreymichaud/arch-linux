@@ -1,0 +1,17 @@
+# Color theme
+theme = Dracula
+
+# Font
+font-size = 13
+
+# Window appearance
+background-opacity = 1.0
+background-blur = false
+
+# Spacing
+window-padding-x = 14
+window-padding-y = 12
+
+# Cursor
+cursor-style = bar
+cursor-style-blink = false
